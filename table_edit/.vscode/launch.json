@@ -1,0 +1,15 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": ".NET WPF Debug",
+            "type": "coreclr",
+            "request": "launch",
+            "program": "${workspaceFolder}/SampleWpfApp/bin/Debug/net10.0-windows/SampleWpfApp.dll",
+            "args": [],
+            "cwd": "${workspaceFolder}",
+            "stopAtEntry": false,
+            "console": "internalConsole"
+        }
+    ]
+}
